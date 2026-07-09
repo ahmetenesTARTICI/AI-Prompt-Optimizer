@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Token Optimizer",
+  "version": "1.0",
+  "description": "Seçili metni daha az token harcayacak şekilde optimize eder.",
+  "permissions": [
+    "contextMenus",
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "Token Optimizer"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
